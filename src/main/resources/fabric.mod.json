@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "sonivo",
+	"version": "${version}",
+	"name": "Sonivo Music",
+	"description": "Press P, search any song and play it in-game. Free music streamed from Audius with a live visualizer, likes, queue and a now-playing HUD.",
+	"authors": ["Sonivo"],
+	"license": "MIT",
+	"icon": "assets/sonivo/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.sonivo.mc.SonivoClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
